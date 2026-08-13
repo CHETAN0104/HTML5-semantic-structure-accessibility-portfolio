@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Chetan Patil's accessible personal portfolio built with semantic HTML5, responsive CSS, and inclusive web practices.">
+  <meta name="author" content="Chetan Patil">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Chetan Patil | Web Developer">
+  <meta property="og:description" content="Accessible and responsive web development portfolio.">
+  <meta property="og:type" content="website">
+  <title>Chetan Patil | Web Developer</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Chetan Patil home">Chetan Patil</a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a aria-current="page" href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Welcome</p>
+          <h1 id="hero-title">Building useful, accessible web experiences.</h1>
+          <p class="lead">I'm Chetan Patil, a web developer focused on semantic HTML, responsive interfaces, and user-friendly digital products.</p>
+          <div class="actions">
+            <a class="button" href="projects.html">View projects</a>
+            <a class="button button-secondary" href="contact.html">Contact me</a>
+          </div>
+        </div>
+        <aside class="card" aria-labelledby="quick-facts-title">
+          <h2 id="quick-facts-title">Quick facts</h2>
+          <dl>
+            <div><dt>Focus</dt><dd>Web Development</dd></div>
+            <div><dt>Core skill</dt><dd>HTML5 & Accessibility</dd></div>
+            <div><dt>Approach</dt><dd>Semantic & responsive</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="principles-title">
+      <div class="container">
+        <p class="eyebrow">What I value</p>
+        <h2 id="principles-title">Accessible by design</h2>
+        <div class="card-grid">
+          <article class="card">
+            <h3>Semantic HTML</h3>
+            <p>Meaningful landmarks and elements make content easier for people and assistive technologies to understand.</p>
+          </article>
+          <article class="card">
+            <h3>Keyboard friendly</h3>
+            <p>Interactive controls have visible focus states and a logical tab order without relying on a mouse.</p>
+          </article>
+          <article class="card">
+            <h3>Responsive UI</h3>
+            <p>Layouts adapt to different viewport sizes while preserving readable content and usable controls.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Chetan Patil. Built with semantic HTML5.</p>
+      <a href="contact.html">Get in touch</a>
+    </div>
+  </footer>
+  <script src="assets/script.js" defer></script>
+</body>
+</html>
